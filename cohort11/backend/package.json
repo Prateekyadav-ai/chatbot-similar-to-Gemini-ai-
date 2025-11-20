@@ -1,0 +1,29 @@
+{
+  "name": "cohort",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ankurdotio/cohort-project.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ankurdotio/cohort-project/issues"
+  },
+  "homepage": "https://github.com/ankurdotio/cohort-project#readme",
+  "dependencies": {
+    "@google/genai": "^1.12.0",
+    "dotenv": "^17.2.3",
+    "empress": "^0.0.2",
+    "express": "^5.1.0",
+    "genai": "^0.0.18",
+    "socket.io": "^4.8.1"
+  }
+}
